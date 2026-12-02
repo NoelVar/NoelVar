@@ -1,9 +1,7 @@
 <h1 align="center">Welcome to my profile</h1>
-<h3 align="center">I am a fresh BSc Computer Science graduate. I currently study MSc at King's College London</h3>
+<h3 align="center">Full-stack developer @ Theodo | MSc Advanced Computing @ King's College London | BSc Computer Science @ University of Westminster</h3>
 
-- 🔭 Currently working on my master's thesis **Vision Transformer-Based Terrain Perception for Off-Road Environments**
-
-- 🌱 I’m invested in **Computer Vision**
+- 🌱 I’m invested in **React**, **React Native**, and **Computer Vision**
 
 - 📫 How to reach me **varnoel11@gmail.com**
 
